@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora</title>
+    <!-- Aqui você pode depois adicionar um link para o CSS -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+  </head>
+
+  <body>
+    <!-- ===== CONTAINER PRINCIPAL ===== -->
+    <main>
+      <!-- Campo de entrada (onde aparece o resultado e os números digitados) -->
+      <input type="text" class="display" />
+
+      <!-- ===== PRIMEIRA LINHA DE BOTÕES ===== -->
+      <div class="linha-de-botao">
+        <button class="button-limpar">C</button>
+        <!-- Limpa tudo -->
+        <button class="operador">/</button>
+        <!-- Operador de divisão -->
+        <button class="operador">*</button>
+        <!-- Operador de multiplicação -->
+        <button class="button-del">Del</button>
+        <!-- Apaga o último dígito -->
+      </div>
+
+      <!-- ===== SEGUNDA LINHA ===== -->
+      <div class="linha-de-botao">
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button class="operador">-</button>
+        <!-- Operador de subtração -->
+      </div>
+
+      <!-- ===== TERCEIRA LINHA ===== -->
+      <div class="linha-de-botao">
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button class="operador">+</button>
+        <!-- Operador de adição -->
+      </div>
+
+      <!-- ===== QUARTA LINHA ===== -->
+      <div class="linha-de-botao">
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button class="botao-igual">=</button>
+        <!-- Botão de resultado -->
+      </div>
+
+      <!-- ===== ÚLTIMA LINHA (0 e ponto) ===== -->
+      <div class="linha-de-botao">
+        <button class="botao-0">0</button>
+        <button>.</button>
+      </div>
+    </main>
+  </body>
+</html>
